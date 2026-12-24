@@ -33444,7 +33444,7 @@ sort: by_weight
 罚站	fá;sd zhàn;lv	982
 发站	fā;fy zhàn;lv	785
 发粘	fā;fy zhān;mv	103
-发毡	fā;fy zhān;mv	4
+发毡	fà;fy zhān;mv	4
 发张	fā;fy zhāng;gi	1328
 发胀	fā;fy zhàng;oi	310
 法杖	fǎ;dq zhàng;av	307
@@ -55100,8 +55100,8 @@ sort: by_weight
 会报	huì;ry bào;fy	1256
 会被	huì;ry bèi;pp	47442
 回呗	huí;wk bei;kb	378
-绘本	huì;sy běn;aa	9634
-回本	huí;wk běn;aa	6496
+回本	huí;wk běn;aa	9634
+绘本	huì;sy běn;aa	6496
 回避	huí;wk bì;zx	20413
 会比	huì;ry bǐ;bb	9118
 挥笔	huī;fi bǐ;vm	188
@@ -122295,6 +122295,7 @@ sort: by_weight
 死口	sǐ;db kǒu;la	54
 撕口	sī;ft kǒu;la	32
 四库	sì;we kù;gi	873
+私库	sī;hs kù;gi	510
 寺库	sì;tc kù;gi	357
 司库	sī;vk kù;gi	285
 四块	sì;we kuài;tg	1080
@@ -130853,10 +130854,10 @@ sort: by_weight
 铜缆	tóng;jk lǎn;sj	60
 通廊	tōng;zy láng;ge	35
 童姥	tóng;ll lǎo;nl	896
-痛了	tòng;by le;al	3416
-同乐	tóng;kk lè;px	1274
+同乐	tóng;kk lè;px	3416
+通了	tōng;zy le;al	1274
 捅了	tǒng;fy le;al	1218
-通了	tōng;zy le;al	251
+痛了	tòng;by le;al	451
 童乐	tóng;ll lè;px	200
 同类	tóng;kk lèi;md	13559
 酮类	tóng;yk lèi;md	210
@@ -136803,7 +136804,7 @@ sort: by_weight
 问到	wèn;mk dào;gd	5212
 文道	wén;wx dào;zz	222
 闻道	wén;me dào;zz	116
-问倒	wèn;mk dào;rd	92
+问倒	wèn;mk dǎo;rd	92
 问的	wèn;mk de;bu	11734
 问得	wèn;mk de;rc	2216
 文德	wén;wx dé;rx	640
@@ -153984,6 +153985,7 @@ sort: by_weight
 瑶瑶	yáo;wf yáo;wf	593
 摇摇	yáo;ff yáo;ff	555
 要要	yào;xn yào;xn	510
+幺幺	yāo;vs yāo;vs	446
 遥遥	yáo;zf yáo;zf	436
 夭夭	yāo;pd yāo;pd	106
 咬咬	yǎo;kf yǎo;kf	84
@@ -205320,7 +205322,6 @@ sort: by_weight
 苯丙胺	běn;cb bǐng;an àn;on	166
 苯并芘	běn;cb bìng;bk pí;cb	842
 奔波吧	bēn;dc bō;dp ba;kb	248
-奔波霸	bēn;dc bō;dp bà;yo	179
 本博客	běn;aa bó;uc kè;bk	490
 奔波了	bēn;dc bō;dp le;al	66
 奔波时	bēn;dc bō;dp shí;to	418
@@ -225537,6 +225538,7 @@ sort: by_weight
 擦擦地	cā;fu cā;fu dì;ty	338
 擦擦粉	cā;fu cā;fu fěn;mf	117
 擦擦汗	cā;fu cā;fu hàn;dg	603
+擦擦灰	cā;fu cā;fu huī;uh	199
 擦擦脸	cā;fu cā;fu liǎn;oq	580
 嚓嚓声	cā;ku cā;ku shēng;tu	52
 擦擦手	cā;fu cā;fu shǒu;pf	598
@@ -230721,6 +230723,8 @@ sort: by_weight
 查纳甘	chá;ad nà;sn gān;ca	162
 刹那间	chà;xd nà;ve jiān;mo	1171
 差哪了	chà;yg nǎ;ke le;al	346
+差哪里	chà;yg nǎ;ke lǐ;tt	71
+插哪里	chā;fj nǎ;ke lǐ;tt	51
 差那么	chà;yg nà;ve me;ps	1112
 查那些	chá;ad nà;ve xiē;ve	28
 查男女	chá;ad nán;tl nǚ;va	52
@@ -244347,7 +244351,7 @@ sort: by_weight
 触摸者	chù;di mō;fd zhě;lo	144
 处木昆	chù;wb mù;ur kūn;ob	261
 畜牧区	chù;xt mù;nw qū;kx	306
-出木衫	chū;uu mù;ur shān;pp	40
+出木杉	chū;uu mù;ur shān;ap	40
 出纳处	chū;uu nà;sn chù;wb	3
 出纳官	chū;uu nà;sn guān;bl	279
 出纳机	chū;uu nà;sn jī;aj	297
@@ -322170,6 +322174,7 @@ sort: by_weight
 该爆料	gāi;yr bào;hu liào;md	536
 该保留	gāi;yr bǎo;ra liú;pt	734
 该报名	gāi;yr bào;fy míng;xk	400
+改包名	gǎi;jw bāo;bs míng;xk	64
 盖薄膜	gài;ym báo;cc mó;od	42
 该报哪	gāi;yr bào;fy nǎ;ke	446
 该包容	gāi;yr bāo;bs róng;bg	572
@@ -416271,6 +416276,7 @@ sort: by_weight
 结实度	jié;sk shí;bd dù;gy	41
 节食法	jié;ce shí;rg fǎ;dq	662
 解释法	jiě;dn shì;mf fǎ;dq	361
+借十法	jiè;ro shí;al fǎ;dq	51
 解释个	jiě;dn shì;mf gè;rl	756
 姐是个	jiě;nq shì;oz gè;rl	494
 碣石宫	jié;ur shí;ak gōng;bk	171
@@ -529438,6 +529444,7 @@ sort: by_weight
 坪石邨	píng;tp shí;ak cūn;te	454
 平时的	píng;au shí;to de;bu	1498
 平时都	píng;au shí;to dōu;le	854
+平十法	píng;au shí;al fǎ;dq	24
 平时分	píng;au shí;to fēn;bd	706
 平时高	píng;au shí;to gāo;wk	666
 平时家	píng;au shí;to jiā;bu	832
@@ -530165,6 +530172,7 @@ sort: by_weight
 破折点	pò;up shé;ft diǎn;vh	39
 颇深吧	pō;py shēn;da ba;kb	180
 破事儿	pò;up shì;gy er;pv	666
+破十法	pò;up shí;al fǎ;dq	37
 破事了	pò;up shì;gy le;al	450
 破事水	pò;up shì;gy shuǐ;ln	6
 破石头	pò;up shí;ak tou;dd	536
@@ -535915,6 +535923,7 @@ sort: by_weight
 千家诗	qiān;pu jiā;bu shī;yc	319
 乾嘉时	qián;uv jiā;tk shí;to	213
 前加速	qián;bd jiā;lk sù;zu	486
+签假条	qiān;vq jià;ry tiáo;wa	34
 千家网	qiān;pu jiā;bu wǎng;kx	328
 千家姓	qiān;pu jiā;bu xìng;nu	3
 钱夹子	qián;jj jiā;ar zi;la	428
@@ -650782,7 +650791,8 @@ sort: by_weight
 唯美吧	wéi;kv měi;yd ba;kb	248
 唯美版	wéi;kv měi;yd bǎn;py	302
 尾煤槽	wěi;um méi;ha cáo;ao	45
-维美德	wéi;sv měi;yd dé;rx	292
+唯美的	wéi;kv měi;yd de;bu	292
+维美德	wéi;sv měi;yd dé;rx	24
 唯美度	wéi;kv měi;yd dù;gy	9
 唯美风	wéi;kv měi;yd fēng;jx	544
 唯美感	wéi;kv měi;yd gǎn;gx	468
@@ -711806,7 +711816,8 @@ sort: by_weight
 需要读	xū;ye yào;xn dú;yd	972
 需要对	xū;ye yào;xn duì;yc	7523
 需要改	xū;ye yào;xn gǎi;jw	1458
-需要感	xū;ye yào;xn gǎn;gx	922
+需要干	xū;ye yào;xn gàn;au	422
+需要感	xū;ye yào;xn gǎn;gx	123
 需要高	xū;ye yào;xn gāo;wk	1341
 需要管	xū;ye yào;xn guǎn;vl	940
 需要光	xū;ye yào;xn guāng;xe	711
@@ -807567,7 +807578,6 @@ sort: by_weight
 巴丙顿道	bā;sl bǐng;an dùn;ty dào;zz	297
 八病九痛	bā;pn bìng;bn jiǔ;pv tòng;by	50
 把病治好	bǎ;fb bìng;bn zhì;dk hǎo;nz	639
-霸波尔奔	bà;yo bō;dp ěr;dx bēn;dc	387
 灞波儿奔	bà;do bō;dp ér;pv bēn;dc	84
 巴不巴适	bā;sl bù;ab bā;sl shì;zu	99
 拔不出脚	bá;fy bù;ab chū;uu jiǎo;oe	130
@@ -899351,7 +899361,6 @@ sort: by_weight
 东西合璧	dōng;ax xi;ak,wk hé;rk bì;uy	396
 东西合一	dōng;ax xi;ak,wk hé;rk yī;aa	4
 东西几何	dōng;ax xi;ak,wk jǐ;pv hé;rk	4
-东羲既驾	dōng;ax xī;yk jì;gw jià;lm	162
 东曦既驾	dōng;ax xī;ok jì;gw jià;lm	38
 东曦既上	dōng;ax xī;ok jì;gw shàng;ba	3
 东西夹击	dōng;ax xi;ak,wk jiā;ar jī;fk	378
@@ -1135182,8 +1135191,8 @@ sort: by_weight
 前前男友	qián;bd qián;bd nán;tl yǒu;uy	639
 前前女友	qián;bd qián;bd nǚ;va yǒu;uy	554
 潜前培训	qián;do qián;bd péi;tk xùn;yi	30
-千千阙歌	qiān;pu qiān;pu quē;mq gē;kq	192
-千千阕歌	qiān;pu qiān;pu què;mt gē;kq	173
+千千阕歌	qiān;pu qiān;pu què;mt gē;kq	192
+千千阙歌	qiān;pu qiān;pu quē;mq gē;kq	173
 浅浅时光	qiǎn;dj qiǎn;dj shí;to guāng;xe	99
 浅浅岁月	qiǎn;dj qiǎn;dj suì;ux yuè;ke	130
 千千万个	qiān;pu qiān;pu wàn;av gè;rl	207
@@ -1235575,6 +1235584,8 @@ sort: by_weight
 挺傻逼的	tǐng;fw shǎ;rw bī;zt de;bu	63
 汀上白沙	tīng;dd shàng;ba bái;po shā;du	423
 挺上火的	tǐng;fw shàng;ba huǒ;br de;bu	279
+停上几天	tíng;rd shàng;ba jǐ;pv tiān;ad	63
+听上几天	tīng;kt shàng;ba jǐ;pv tiān;ad	35
 听上去是	tīng;kt shàng;ba qù;ts shì;oz	107
 町上寿司	tǐng;td shàng;ba shòu;fc sī;vk	10
 挺上头的	tǐng;fw shàng;ba tóu;dd de;bu	234
@@ -1316874,6 +1316885,8 @@ sort: by_weight
 也不明白	yě;vv bù;ab míng;oo bai;po	1012
 也不能够	yě;vv bù;ab néng;sb gòu;jx	806
 也不能离	yě;vv bù;ab néng;sb lí;wn	590
+也不能吗	yě;vv bù;ab néng;sb ma;km	49
+也不能骂	yě;vv bù;ab néng;sb mà;xm	19
 夜不能寐	yè;ww bù;ab néng;sb mèi;bw	584
 夜不能眠	yè;ww bù;ab néng;sb mián;om	19
 也不能说	yě;vv bù;ab néng;sb shuō;yx	4823
@@ -1346613,8 +1346626,8 @@ sort: by_weight
 有德无才	yǒu;uo dé;rx wú;ay cái;up	31
 有的无的	yǒu;uo de;bu wú;ay de;bu	441
 有的学生	yǒu;uo de;bu xué;xz shēng;pf	923
-有的一比	yǒu;uo de;bu yì;aa bǐ;bb	634
-有的一拼	yǒu;uo de;bu yì;aa pīn;fk	587
+有得一比	yǒu;uo de;rc yì;aa bǐ;bb	634
+有得一拼	yǒu;uo de;rc yì;aa pīn;fk	587
 有德有才	yǒu;uo dé;rx yǒu;uo cái;up	28
 有得有失	yǒu;uo de;rc yǒu;uo shī;pf	330
 有德之人	yǒu;uo dé;rx zhī;dn rén;pn	85
